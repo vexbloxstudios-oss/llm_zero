@@ -67,7 +67,7 @@ def train(epochs=100):
 
 if __name__ == "__main__":
     # Train for 50 epochs just to see it work
-    train(epochs=50)
+    train(epochs=5)
     
     # Generate a sample
     print("\nGenerating sample:")
