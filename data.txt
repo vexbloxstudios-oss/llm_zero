@@ -1,0 +1,18 @@
+the cat sat on the mat.
+the dog sat on the log.
+the cat ran to the dog.
+the dog ran to the cat.
+a cat and a dog sat.
+a dog and a cat ran.
+the cat is a pet.
+the dog is a pet.
+the cat and the dog are pets.
+the sun is hot.
+the moon is cold.
+the sun is in the sky.
+the moon is in the sky.
+the sky is blue.
+the sky is dark.
+a cat can see the moon.
+a dog can see the sun.
+the cat and the dog can see the sky.
