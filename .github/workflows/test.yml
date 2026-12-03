@@ -27,3 +27,6 @@ jobs:
 
       - name: Test model
         run: python model.py
+
+      - name: Test training
+        run: python train.py
