@@ -24,3 +24,6 @@ jobs:
           assert abs(y.grad - 2.0) < 1e-9, f'y.grad={y.grad}'
           print('autograd OK:', z.data)
           "
+
+      - name: Test model
+        run: python model.py
