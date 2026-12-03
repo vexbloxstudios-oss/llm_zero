@@ -12,3 +12,15 @@ jobs:
 
       - name: Test tokenizer
         run: python tokenizer.py
+
+      - name: Test autograd
+        run: |
+          python -c "
+          from tensor import Value
+          x = Value(2.0); y = Value(3.0)
+          z = x * y + x
+          z.backward()
+          assert abs(x.grad - 4.0) < 1e-9, f'x.grad={x.grad}'
+          assert abs(y.grad - 2.0) < 1e-9, f'y.grad={y.grad}'
+          print('autograd OK:', z.data)
+          "
